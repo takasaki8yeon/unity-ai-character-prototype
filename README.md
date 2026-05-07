@@ -16,3 +16,7 @@ UnityとVRMを用いたAIキャラクター試作です。
 ## Environment
 - Unity 2022
 - VRM
+
+## Demo
+X post:
+https://x.com/Takasaki_yeon/status/2052388488553857078?s=20
